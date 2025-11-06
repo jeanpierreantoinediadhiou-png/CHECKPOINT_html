@@ -1,0 +1,146 @@
+index.html1
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Jean Pierre</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+        header, nav, main, footer {
+            padding: 20px;
+        }
+        nav {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff6600;
+        }
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+            text-align: left;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barre de navigation -->
+    <header>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#about">À propos</a>
+            <a href="#work">Travail</a>
+            <a href="#cv">CV</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Accueil -->
+        <section id="accueil">
+            <h1>Bienvenue sur mon portfolio</h1>
+            <p>Je suis <strong>Jean Pierre Antoine Diadhiou</strong>, développeur web en formation.</p>
+            <video controls width="400">
+                <source src="video.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la vidéo.
+            </video>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="about">
+            <h2>À propos de moi</h2>
+            <p>Passionné par la technologie et le design, j'aime créer des sites web modernes et fonctionnels.</p>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Votre navigateur ne supporte pas l’audio.
+            </audio>
+        </section>
+
+        <!-- Section Travail -->
+        <section id="work">
+            <h2>Mes projets récents</h2>
+            <ul>
+                <li>Site vitrine pour une école locale</li>
+                <li>Application de gestion des stocks</li>
+                <li>Portfolio personnel en HTML/CSS</li>
+            </ul>
+        </section>
+
+        <!-- Section CV -->
+        <section id="cv">
+            <h2>Mon parcours</h2>
+            <table>
+                <tr>
+                    <th>Année</th>
+                    <th>Formation / Expérience</th>
+                    <th>Établissement / Entreprise</th>
+                </tr>
+                <tr>
+                    <td>2024</td>
+                    <td>Formation en développement web</td>
+                    <td>OpenClassrooms</td>
+                </tr>
+                <tr>
+                    <td>2023</td>
+                    <td>Stage en conception graphique</td>
+                    <td>Graphik Studio Dakar</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact">
+            <h2>Contactez-moi</h2>
+            <form action="#" method="post">
+                <label for="nom">Nom :</label><br>
+                <input type="text" id="nom" name="nom" required><br><br>
+
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2025 Jean Pierre Antoine Diadhiou | Tous droits réservés</p>
+        <p><a href="#accueil" style="color:white;">Retour en haut</a></p>
+    </footer>
+
+</body>
+</html>
